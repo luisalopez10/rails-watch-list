@@ -1,0 +1,19 @@
+.list-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 180px;
+  background-color: #252525;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.list-card:hover {
+  background-color: #404040;
+  color: white;
+  transform: scale(1.03);
+}

@@ -24,6 +24,11 @@
   </head>
 
   <body>
+   <nav class="navbar navbar-light bg-white px-4">
+    <%= link_to "🎬 Watch List", lists_path, class: "navbar-brand" %>
+    <%= link_to "Create a list", new_list_path, class: "btn btn-dark" %>
+   </nav>
+
     <%= yield %>
   </body>
 </html>
