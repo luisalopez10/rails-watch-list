@@ -1,3 +1,13 @@
+<% if @list.photo.attached? %>
+  <div class="banner" style="background-image: url('<%= cl_image_path @list.photo.key %>')">
+    <h1><%= @list.name %></h1>
+  </div>
+<% else %>
+  <div class="banner">
+    <h1><%= @list.name %></h1>
+  </div>
+<% end %>
+
 <div class="container mt-4">
   <h1><%= @list.name %></h1>
 
@@ -23,5 +33,6 @@
   </div>
 
   <%= link_to "Add a movie", new_list_bookmark_path(@list), class: "btn btn-dark" %>
+  <%= link_to "Edit list", edit_list_path(@list), class: "btn btn-outline-dark" %>
   <%= link_to "Back to lists", lists_path, class: "btn btn-outline-dark" %>
 </div>
